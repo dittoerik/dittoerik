@@ -1,36 +1,46 @@
 <h1 align="center">Ditto</h1>
-<p align="center"><a href="https://github.com/dittoerik">@dittoerik</a> · Full Stack Developer · System Administrator</p>
-<p align="center">I build web apps, automate deployments and manage Linux servers.</p>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=tailwind,nextjs,html,python,php,laravel" alt="Tailwind CSS, Next.js, HTML, Python, PHP and Laravel" /></p>
-
-<p align="center"><a href="https://discord.gg/4Zvzuuw7bf">Discord</a> · <a href="https://github.com/dittoerik?tab=repositories">Projects</a> · <a href="https://dev.to/sys_swastik">DEV.to</a></p>
-
-![Pulse](assets/pulse.svg)
-
-## Contribution Snake
-
-[![Contribution snake](assets/snake.svg)](https://github.com/dittoerik)
 
 <p align="center">
-<a href="https://discord.gg/4Zvzuuw7bf"><img src="assets/ditrey.webp" width="110" alt="Ditrey Development"/></a>
+  Full Stack Developer · System Administrator · Infrastructure Enthusiast
 </p>
-<h2 align="center">Ditrey Development</h2>
-<p align="center">Building a web app or running a server? Show us what you're working on.</p>
-<p align="center"><a href="https://discord.gg/4Zvzuuw7bf"><b>Join Ditrey Development on Discord ↗</b></a></p>
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dittoerik&label=Profile%20Views&color=168B94&style=flat-square" alt="Profile Views" />
+</p>
 
 ![Pulse](assets/pulse.svg)
 
-## Tech Stack
+## 💫 About Me
 
-**Favourites** · Tailwind CSS · Next.js · HTML5 · Python · PHP · Laravel
+- 🔭 Currently working on **Ditrey Development**.
+- 🌱 Exploring modern web development and backend systems.
+- 💻 Passionate about system administration and cloud infrastructure.
+- ⚡ Interested in automation, virtualization and performance optimization.
+- 💬 Ask me about **Full Stack Development, Linux and Infrastructure**.
 
-<details>
-<summary>All languages, frameworks and tools</summary>
+## ❤️ Favourite Technologies
 
-### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tailwind,nextjs,html,python,php,laravel&theme=dark" alt="Favourite Technologies" />
+</p>
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/dittoerik)
+[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=plastic&logo=devdotto&logoColor=white)](https://dev.to/sys_swastik)
+
+<p align="left">
+  <a href="https://discord.gg/4Zvzuuw7bf">
+    <img src="assets/ditrey.webp" width="28" height="28" align="center" alt="Ditrey Development" />
+    <strong>&nbsp;Ditrey Development</strong>
+  </a>
+</p>
+
+![Pulse](assets/pulse.svg)
+
+## 💻 Tech Stack
+
+### 👨‍💻 Programming Languages
 
 ![Apache Groovy](https://img.shields.io/badge/Apache_Groovy-4298B8?style=plastic&logo=apachegroovy&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white)
@@ -148,30 +158,29 @@
 ![Battle.net](https://img.shields.io/badge/Battle.net-00AEFF?style=plastic&logo=battledotnet&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/Epic_Games-313131?style=plastic&logo=epicgames&logoColor=white)
 
-</details>
+![Pulse](assets/pulse.svg)
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=dittoerik&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&title_color=38BFC3&icon_color=38BFC3&bg_color=0D1117" alt="GitHub Statistics" />
+  <img width="43%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dittoerik&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=38BFC3&bg_color=0D1117" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com/?user=dittoerik&theme=github-dark-blue&hide_border=true&ring=38BFC3&fire=38BFC3&currStreakLabel=38BFC3&background=0D1117" alt="GitHub Streak" />
+</p>
 
 ![Pulse](assets/pulse.svg)
 
-## 📊 GitHub Stats
-
-[Public contributions](https://github.com/dittoerik) · [Repositories](https://github.com/dittoerik?tab=repositories)
-
-<details>
-<summary>Show statistics, streak and languages</summary>
-
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=dittoerik&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img src="./assets/snake.svg" width="100%" alt="GitHub Contribution Snake Animation" />
 </p>
+
+![Pulse](assets/pulse.svg)
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dittoerik&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <sub>Made with ❤️ by Ditto</sub>
 </p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dittoerik&theme=github_dark&hide_border=true&layout=compact&langs_count=8" alt="Most Used Languages" />
-</p>
-
-</details>
-
-[Collaborate on T-Rex](https://github.com/sysswastik/T-Rex) · ![Views](https://komarev.com/ghpvc/?username=dittoerik&color=168B94&style=flat-square)
