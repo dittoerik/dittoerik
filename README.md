@@ -1,32 +1,34 @@
-# Hi 👋, I'm Ditto
+<h1 align="center">Ditto</h1>
+<p align="center"><a href="https://github.com/dittoerik">@dittoerik</a> · Full Stack Developer · System Administrator</p>
+<p align="center">I build web apps, automate deployments and manage Linux servers.</p>
 
-<h3 align="center">A passionate Full Stack Developer and System Administrator from India!</h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=tailwind,nextjs,html,python,php,laravel" alt="Tailwind CSS, Next.js, HTML, Python, PHP and Laravel" /></p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Ditto&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<p align="center"><a href="https://discord.gg/4Zvzuuw7bf">Discord</a> · <a href="https://github.com/dittoerik?tab=repositories">Projects</a> · <a href="https://dev.to/sys_swastik">DEV.to</a></p>
+
+![Pulse](assets/pulse.svg)
+
+## Contribution Snake
+
+[![Contribution snake](assets/snake.svg)](https://github.com/dittoerik)
+
+<p align="center">
+<a href="https://discord.gg/4Zvzuuw7bf"><img src="assets/ditrey.webp" width="110" alt="Ditrey Development"/></a>
 </p>
+<h2 align="center">Ditrey Development</h2>
+<p align="center">Building a web app or running a server? Show us what you're working on.</p>
+<p align="center"><a href="https://discord.gg/4Zvzuuw7bf"><b>Join Ditrey Development on Discord ↗</b></a></p>
 
-## 💫 About Me
 
-- 🔭 Currently working on exciting new projects.
-- 🌱 Exploring modern web development and backend systems.
-- 👯 Looking to collaborate on [T-Rex Web Application](https://github.com/sysswastik/T-Rex).
-- 💻 Passionate about system administration and cloud infrastructure.
-- 💬 Ask me about **Full Stack Development, Linux and Virtualization**.
-- ⚡ Building scalable, reliable and performance-focused applications.
 
-## ❤️ Favourite Technologies
+![Pulse](assets/pulse.svg)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tailwind,nextjs,html,python,php,laravel&theme=dark" alt="Favourite Technologies" />
-</p>
+## Tech Stack
 
-## 🌐 Connect With Me
+**Favourites** · Tailwind CSS · Next.js · HTML5 · Python · PHP · Laravel
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ditto)
-[![DEV.to](https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/sys_swastik)
-
-## 💻 Tech Stack
+<details>
+<summary>All languages, frameworks and tools</summary>
 
 ### Programming Languages
 
@@ -146,26 +148,30 @@
 ![Battle.net](https://img.shields.io/badge/Battle.net-00AEFF?style=plastic&logo=battledotnet&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/Epic_Games-313131?style=plastic&logo=epicgames&logoColor=white)
 
+</details>
+
+![Pulse](assets/pulse.svg)
+
 ## 📊 GitHub Stats
 
+[Public contributions](https://github.com/dittoerik) · [Repositories](https://github.com/dittoerik?tab=repositories)
+
+<details>
+<summary>Show statistics, streak and languages</summary>
+
+
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Ditto&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+  <img src="https://github-stats-extended.vercel.app/api?username=dittoerik&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ditto&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=dittoerik&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ditto&theme=github_dark&hide_border=true&layout=compact&langs_count=8" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dittoerik&theme=github_dark&hide_border=true&layout=compact&langs_count=8" alt="Most Used Languages" />
 </p>
 
----
+</details>
 
-<p align="center">
-  <b>Build. Deploy. Optimize. Repeat.</b>
-</p>
-
-<p align="center">
-  <sub>Driven by curiosity. Built with passion.</sub>
-</p>
+[Collaborate on T-Rex](https://github.com/sysswastik/T-Rex) · ![Views](https://komarev.com/ghpvc/?username=dittoerik&color=168B94&style=flat-square)
